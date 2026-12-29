@@ -55,9 +55,11 @@ I learn through projects, peer reviews, debugging and iteration.
 
 ## GitHub activity
 
+## GitHub Activity
+
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=nabil4416&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0B1326&amp;title_color=67E8F9&amp;icon_color=A78BFA&amp;text_color=E2E8F0" width="49%" alt="Public GitHub activity statistics"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nabil4416&amp;layout=compact&amp;hide_border=true&amp;bg_color=0B1326&amp;title_color=67E8F9&amp;text_color=E2E8F0" width="43%" alt="Languages across public GitHub repositories"/>
+  <img src="./assets/stats.svg" width="48%" alt="GitHub Activity"/>
+  <img src="./assets/languages.svg" width="48%" alt="Top Languages"/>
 </div>
 
 ### Maze-chase contribution animation
@@ -66,7 +68,8 @@ I learn through projects, peer reviews, debugging and iteration.
   <img src="./assets/contributions.svg" width="100%" alt="Animated contribution calendar with an original maze-chase rover"/>
 </div>
 
-Inspired by my 42 arcade project. The calendar is refreshed by GitHub Actions after activation; the preview is explicitly labeled until the first successful run.
+Inspired by my 42 arcade project. My GitHub statistics and contribution maze are generated with Python
+and automatically refreshed through GitHub Actions.
 
 <div align="center">
   <a href="https://linkedin.com/in/isaac-nabil/">Let's connect on LinkedIn</a> · <a href="https://youtube.com/@ahnatechnology5998">YouTube</a>
