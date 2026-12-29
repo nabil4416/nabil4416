@@ -1,0 +1,41 @@
+name: Refresh contribution maze
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '15 4 * * 1'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/contributions.yml'
+      - 'scripts/contributions.py'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: contribution-maze
+  cancel-in-progress: false
+
+jobs:
+  render:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@v4
+      - name: Generate contribution calendar
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/contributions.py --login nabil4416
+      - name: Save updated calendar
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/contributions.svg
+          if git diff --cached --quiet; then
+            echo "Calendar unchanged"
+          else
+            git commit -m "chore: refresh contribution maze"
+            git push origin HEAD:main
+          fi
