@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Isaac Nabil — software, data and applied AI</title>
+  <desc id="desc">Navy developer banner with cyan and violet network paths.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#081120"/><stop offset="1" stop-color="#172345"/></linearGradient>
+    <linearGradient id="line" x2="1" y2="1"><stop stop-color="#67e8f9"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#64748b" stroke-opacity=".12"/></pattern>
+    <radialGradient id="glow"><stop stop-color="#7c3aed" stop-opacity=".28"/><stop offset="1" stop-color="#7c3aed" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect x="1" y="1" width="1198" height="318" rx="22" fill="url(#bg)" stroke="#425476"/>
+  <rect x="1" y="1" width="1198" height="318" rx="22" fill="url(#grid)"/>
+  <ellipse cx="975" cy="145" rx="220" ry="155" fill="url(#glow)"/>
+  <g stroke="url(#line)" fill="none" stroke-width="2.5" opacity=".8">
+    <path d="M795 68H884L934 118H1032L1111 40"/>
+    <path d="M781 130H850L902 182H1016L1120 286"/>
+    <path d="M812 250H876L941 185L1001 245H1125"/>
+    <path d="M934 118V185M1032 118V164H1124"/>
+    <path d="M850 130V89H900"/>
+  </g>
+  <g fill="#0c172d" stroke="#67e8f9" stroke-width="2">
+    <circle cx="795" cy="68" r="6"/><circle cx="884" cy="68" r="6"/><circle cx="934" cy="118" r="10"/><circle cx="1032" cy="118" r="7"/><circle cx="850" cy="130" r="7"/><circle cx="941" cy="185" r="12"/><circle cx="1016" cy="182" r="6"/><circle cx="1124" cy="164" r="6"/><circle cx="1125" cy="245" r="6"/><circle cx="812" cy="250" r="6"/>
+  </g>
+  <g fill="#a78bfa"><circle cx="1111" cy="40" r="5"/><circle cx="1120" cy="286" r="5"/><circle cx="1001" cy="245" r="5"/><circle cx="900" cy="89" r="5"/></g>
+  <rect x="54" y="49" width="44" height="4" rx="2" fill="#67e8f9"/>
+  <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace">
+    <text x="54" y="87" fill="#a5b4fc" font-size="18" letter-spacing="3">42 BRUSSELS  /  BELGIUM</text>
+    <text x="50" y="155" fill="#f1f5f9" font-size="58" font-weight="700" letter-spacing="-2">Isaac Nabil</text>
+    <text x="54" y="200" fill="#67e8f9" font-size="25" font-weight="600">Software · Data · Applied AI</text>
+    <text x="54" y="244" fill="#cbd5e1" font-size="18">Learn by building. Solve with clarity.</text>
+    <text x="54" y="282" fill="#a78bfa" font-size="15">C  /  PYTHON  /  SYSTEMS  /  EDUCATION</text>
+  </g>
+</svg>

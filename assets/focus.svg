@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="56" viewBox="0 0 880 56" role="img" aria-label="C and systems, Python and automation, applied AI in progress">
+  <rect x="1" y="1" width="878" height="54" rx="12" fill="#0b1326" stroke="#33466a"/>
+  <circle cx="29" cy="28" r="5" fill="#67e8f9"/>
+  <g font-family="ui-monospace,Consolas,monospace" font-size="21" font-weight="600" text-anchor="middle">
+    <text x="440" y="35" fill="#67e8f9">C + SYSTEMS PROGRAMMING<animate attributeName="opacity" values="1;1;0;0;0;0;1" keyTimes="0;.27;.33;.66;.94;.99;1" dur="12s" repeatCount="indefinite"/></text>
+    <text x="440" y="35" fill="#a78bfa" opacity="0">PYTHON + AUTOMATION<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;.33;.39;.60;.66;1" dur="12s" repeatCount="indefinite"/></text>
+    <text x="440" y="35" fill="#67e8f9" opacity="0">BUILDING TOWARD APPLIED AI<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.66;.72;.94;1" dur="12s" repeatCount="indefinite"/></text>
+  </g>
+</svg>
