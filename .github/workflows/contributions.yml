@@ -1,4 +1,5 @@
-name: Refresh contribution maze
+
+name: Refresh GitHub Profile
 
 on:
   workflow_dispatch:
@@ -9,6 +10,7 @@ on:
     paths:
       - '.github/workflows/contributions.yml'
       - 'scripts/contributions.py'
+      - 'scripts/profile_stats.py'
 
 permissions:
   contents: write
@@ -21,21 +23,42 @@ jobs:
   render:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
+
     steps:
       - name: Check out profile repository
         uses: actions/checkout@v4
+
       - name: Generate contribution calendar
         env:
           GH_TOKEN: ${{ github.token }}
         run: python3 scripts/contributions.py --login nabil4416
-      - name: Save updated calendar
+
+      - name: Generate GitHub statistics
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for attempt in 1 2 3; do
+            if python3 scripts/profile_stats.py; then
+              exit 0
+            fi
+            if [ "$attempt" -lt 3 ]; then
+              sleep $((attempt * 10))
+            fi
+          done
+          exit 1
+
+      - name: Save updated profile graphics
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
           git add assets/contributions.svg
+          git add assets/stats.svg assets/languages.svg
+
           if git diff --cached --quiet; then
-            echo "Calendar unchanged"
+            echo "Profile unchanged"
           else
-            git commit -m "chore: refresh contribution maze"
+            git commit -m "chore: refresh GitHub profile graphics"
             git push origin HEAD:main
           fi

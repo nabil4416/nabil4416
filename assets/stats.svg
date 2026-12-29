@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+        width="520" height="260" viewBox="0 0 520 260">
+        <rect x="1" y="1" width="518" height="258"
+            rx="16" fill="#0B1326" stroke="#34466A"/>
+        <g font-family="monospace">
+            <text x="26" y="35" font-size="21"
+                font-weight="bold" fill="#67E8F9">
+                GitHub Activity
+            </text>
+            
+        <text x="26" y="85" font-size="15" fill="#CBD5E1">
+            Contributions (last year)
+        </text>
+        <text x="490" y="85" font-size="23"
+            text-anchor="end" fill="#A78BFA">
+            1,024
+        </text>
+        <text x="26" y="143" font-size="15" fill="#CBD5E1">
+            Public non-fork repositories
+        </text>
+        <text x="490" y="143" font-size="23"
+            text-anchor="end" fill="#A78BFA">
+            31
+        </text>
+        <text x="26" y="201" font-size="15" fill="#CBD5E1">
+            Stars on those repositories
+        </text>
+        <text x="490" y="201" font-size="23"
+            text-anchor="end" fill="#A78BFA">
+            7
+        </text>
+        </g>
+    </svg>
